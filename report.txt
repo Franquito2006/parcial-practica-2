@@ -1,0 +1,5 @@
+velocidad de viento max: 13.100000,min: 4.600000,media: 8.681258
+tension max: 318.200000,min: 28.100000, media: 246.759627
+corriente max: 4.800000,min: 0.000000,media: 1.900972
+potencia max: 1431.900000,min: 0.000000,media: 472.779246
+energia entregada a la red electrica: 0.513622
